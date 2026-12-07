@@ -4,14 +4,14 @@
   "github_url": "https://github.com/June031228/history-geography-daily",
   "start_date": "2026-08-31",
   "total_lessons": 150,
-  "next_lesson": 19,
-  "last_published_date": "2026-12-04",
-  "last_published_type": "lesson_069",
+  "next_lesson": 71,
+  "last_published_date": "2026-12-07",
+  "last_published_type": "lesson_070",
   "tencent_doc": {
     "file_id": "WCXltHmkirOb",
     "url": "https://docs.qq.com/aio/DV0NYbHRIbWtpck9i"
   },
-  "last_makeup_for_date": "2026-12-03",
+  "last_makeup_for_date": "2026-12-04",
   "makeup_published_dates": [
     "2026-09-06",
     "2026-09-10",
@@ -55,6 +55,7 @@
     "2026-11-21",
     "2026-11-24",
     "2026-12-01",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-07"
   ]
 }
