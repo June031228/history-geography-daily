@@ -5,8 +5,8 @@
   "start_date": "2026-08-31",
   "total_lessons": 150,
   "next_lesson": 72,
-  "last_published_date": "2026-12-07",
-  "last_published_type": "lesson_071",
+  "last_published_date": "2026-12-08",
+  "last_published_type": "review_week_14",
   "tencent_doc": {
     "file_id": "WCXltHmkirOb",
     "url": "https://docs.qq.com/aio/DV0NYbHRIbWtpck9i"
@@ -15,12 +15,40 @@
     {
       "date": "2026-12-08",
       "reason": "课号连续性核查发现27课从未生成文件（非发布失败），按大纲补齐",
-      "lessons": [19, 20, 21, 22, 23, 24, 25, 26, 27, 29, 30, 35, 36, 40, 43, 45, 48, 49, 50, 53, 55, 60, 61, 63, 64, 65, 66],
+      "lessons": [
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        29,
+        30,
+        35,
+        36,
+        40,
+        43,
+        45,
+        48,
+        49,
+        50,
+        53,
+        55,
+        60,
+        61,
+        63,
+        64,
+        65,
+        66
+      ],
       "count": 27,
       "note": "补发文件按原定日历日期命名，GitHub 目录中按文件名排序即可落在相邻课次之间"
     }
   ],
-  "last_makeup_for_date": "2026-12-04",
+  "last_makeup_for_date": "2026-12-06",
   "makeup_published_dates": [
     "2026-09-06",
     "2026-09-10",
@@ -65,6 +93,7 @@
     "2026-11-24",
     "2026-12-01",
     "2026-12-03",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-06"
   ]
 }
