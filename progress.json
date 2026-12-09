@@ -4,9 +4,9 @@
   "github_url": "https://github.com/June031228/history-geography-daily",
   "start_date": "2026-08-31",
   "total_lessons": 150,
-  "next_lesson": 72,
-  "last_published_date": "2026-12-08",
-  "last_published_type": "review_week_14",
+  "next_lesson": 73,
+  "last_published_date": "2026-12-09",
+  "last_published_type": "lesson_072",
   "tencent_doc": {
     "file_id": "WCXltHmkirOb",
     "url": "https://docs.qq.com/aio/DV0NYbHRIbWtpck9i"
@@ -48,7 +48,7 @@
       "note": "补发文件按原定日历日期命名，GitHub 目录中按文件名排序即可落在相邻课次之间"
     }
   ],
-  "last_makeup_for_date": "2026-12-06",
+  "last_makeup_for_date": "2026-12-08",
   "makeup_published_dates": [
     "2026-09-06",
     "2026-09-10",
@@ -94,6 +94,7 @@
     "2026-12-01",
     "2026-12-03",
     "2026-12-07",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-08"
   ]
 }
