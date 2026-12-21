@@ -4,9 +4,9 @@
   "github_url": "https://github.com/June031228/history-geography-daily",
   "start_date": "2026-08-31",
   "total_lessons": 150,
-  "next_lesson": 73,
-  "last_published_date": "2026-12-09",
-  "last_published_type": "lesson_072",
+  "next_lesson": 82,
+  "last_published_date": "2026-12-21",
+  "last_published_type": "lesson_081",
   "tencent_doc": {
     "file_id": "WCXltHmkirOb",
     "url": "https://docs.qq.com/aio/DV0NYbHRIbWtpck9i"
@@ -46,9 +46,31 @@
       ],
       "count": 27,
       "note": "补发文件按原定日历日期命名，GitHub 目录中按文件名排序即可落在相邻课次之间"
+    },
+    {
+      "date": "2026-12-21",
+      "reason": "12月11日—12月20日连续缺课（上次发布为12-10第073课），按课号顺序一次性补齐并发布当日第081课",
+      "lessons": [
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81
+      ],
+      "specials": [
+        "第十五周地理专题",
+        "第十五周轻复盘",
+        "第十六周地理专题",
+        "第十六周轻复盘"
+      ],
+      "count": 12,
+      "note": "074/075因12-10已占位顺延一日命名；076-080与两周周末专题按原定日历命名；081为今日正常发布"
     }
   ],
-  "last_makeup_for_date": "2026-12-08",
+  "last_makeup_for_date": "2026-12-21",
   "makeup_published_dates": [
     "2026-09-06",
     "2026-09-10",
@@ -95,6 +117,10 @@
     "2026-12-03",
     "2026-12-07",
     "2026-12-06",
-    "2026-12-08"
-  ]
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-21"
+  ],
+  "cycle": 1,
+  "cycle_total_lessons": 150
 }
